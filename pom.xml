@@ -29,6 +29,8 @@
     <properties>
         <java.version>25</java.version>
         <spring-ai.version>2.1.0</spring-ai.version>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
     </properties>
     <dependencies>
         <dependency>
@@ -53,6 +55,11 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-starter-vector-store-pgvector</artifactId>
         </dependency>
 
         <dependency>
@@ -103,7 +110,7 @@
                         <configuration>
                             <annotationProcessorPaths>
                                 <path>
-                                    <groupId>org.projectlombok</groupId>
+                                    <groupId>org.project lombok</groupId>
                                     <artifactId>lombok</artifactId>
                                 </path>
                             </annotationProcessorPaths>
