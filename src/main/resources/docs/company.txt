@@ -1,0 +1,11 @@
+ABC Technologies is an AI software company.
+
+The company was founded in 2020.
+
+The CEO is John Smith.
+
+The headquarters is in Kolkata.
+
+The company develops Spring Boot and AI applications.
+
+There are 40 employees.

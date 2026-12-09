@@ -1,4 +1,4 @@
-package com.springai.springai1;
+package com.springai.springai1.configs;
 
 import com.springai.springai1.advisors.MyCustomAdvisor;
 import org.springframework.ai.chat.client.ChatClient;
